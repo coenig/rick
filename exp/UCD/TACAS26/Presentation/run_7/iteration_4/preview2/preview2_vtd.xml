@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Scenario>
+<Scenario RevMajor="2" RevMinor="2">
+	<Layout Database="../Databases/SR_3L_BML.opt.osgb" File="../Databases/SR_3L_BML.xodr"/>
+	<VehicleList ConfigFile="Distros/Current/Config/Players/Vehicles"/>
+	<DriverList ConfigFile="Distros/Current/Config/Players/driverCfg.xml"/>
+	<CharacterList ConfigFile="Distros/Current/Config/Players/Pedestrians"/>
+	<ObjectList ConfigFile="Distros/Current/Config/Players/Objects"/>
+	<DynObjects Path="Distros/Current/Config/DynObjects/Logic"/>
+	<TrafficElements/>
+	<PulkTraffic/>
+	<TrafficControl>
+		<Player>
+			<Description Driver="DefaultDriver" Control="external" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="ego"/>
+			<Init>
+				<Speed Value="0.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="0"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___609___"/>
+			<Init>
+				<Speed Value="14.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="1"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___619___"/>
+			<Init>
+				<Speed Value="15.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="2"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___629___"/>
+			<Init>
+				<Speed Value="10.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="3"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___639___"/>
+			<Init>
+				<Speed Value="9.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="4"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___649___"/>
+			<Init>
+				<Speed Value="5.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="0.000000" PathShapeId="5"/>
+			</Init>
+		</Player>
+		<PlayerActions Player="ego">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="134.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___609___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="134.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="0.000000" Target="14.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___619___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="191.000000" Y="24.500000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="0.000000" Target="15.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___629___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="225.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="0.000000" Target="10.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___639___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="277.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="0.000000" Target="9.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___649___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="329.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="0.000000" Target="5.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+		</PlayerActions>
+		</TrafficControl>
+	<MovingObjectsControl>
+		<PathShape ShapeId="0" ShapeType="polyline" Closed="false" Name="PathShape0">
+			<Waypoint X="134.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="134.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="1" ShapeType="polyline" Closed="false" Name="PathShape1">
+			<Waypoint X="134.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="134.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="2" ShapeType="polyline" Closed="false" Name="PathShape2">
+			<Waypoint X="191.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="191.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="3" ShapeType="polyline" Closed="false" Name="PathShape3">
+			<Waypoint X="225.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="225.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="4" ShapeType="polyline" Closed="false" Name="PathShape4">
+			<Waypoint X="277.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="277.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="5" ShapeType="polyline" Closed="false" Name="PathShape5">
+			<Waypoint X="329.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="329.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		</MovingObjectsControl>
+	<LightSigns/>
+	<Selections/>
+</Scenario>

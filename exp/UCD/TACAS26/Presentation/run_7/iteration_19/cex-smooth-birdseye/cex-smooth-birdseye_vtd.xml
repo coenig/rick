@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Scenario>
+<Scenario RevMajor="2" RevMinor="2">
+	<Layout Database="../Databases/SR_3L_BML.opt.osgb" File="../Databases/SR_3L_BML.xodr"/>
+	<VehicleList ConfigFile="Distros/Current/Config/Players/Vehicles"/>
+	<DriverList ConfigFile="Distros/Current/Config/Players/driverCfg.xml"/>
+	<CharacterList ConfigFile="Distros/Current/Config/Players/Pedestrians"/>
+	<ObjectList ConfigFile="Distros/Current/Config/Players/Objects"/>
+	<DynObjects Path="Distros/Current/Config/DynObjects/Logic"/>
+	<TrafficElements/>
+	<PulkTraffic/>
+	<TrafficControl>
+		<Player>
+			<Description Driver="DefaultDriver" Control="external" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="ego"/>
+			<Init>
+				<Speed Value="0.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="150.000000" PathShapeId="0"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___609___"/>
+			<Init>
+				<Speed Value="22.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="150.000000" PathShapeId="1"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___619___"/>
+			<Init>
+				<Speed Value="19.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="92.000000" PathShapeId="2"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___629___"/>
+			<Init>
+				<Speed Value="13.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="105.000000" PathShapeId="3"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___639___"/>
+			<Init>
+				<Speed Value="9.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="71.000000" PathShapeId="4"/>
+			</Init>
+		</Player>
+		<Player>
+			<Description Driver="DefaultDriver" Control="internal" AdaptDriverToVehicleType="true" Type="AlfaRomeo_Brera_10_BiancoSpino" Name="veh___649___"/>
+			<Init>
+				<Speed Value="6.000000"/>
+				<PosPathShape/>
+                <PathShapeRef StartS="0.1" EndAction="continue" TargetS="40.000000" PathShapeId="5"/>
+			</Init>
+		</Player>
+		<PlayerActions Player="ego">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="21.000000" NetDist="false" CounterVal="0" Pivot="ego"/>
+				<SpeedChange Rate="0.000000" Target="0.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___609___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="2.000000" Target="24.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="3.000000" Target="27.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="3.000000" Target="30.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="3.000000" Target="33.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="3.000000" Target="36.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="276.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___609___"/>
+				<SpeedChange Rate="0.000000" Target="36.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___619___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="3.000000" Target="16.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="1.000000" Target="15.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="3.000000" Target="18.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="3.000000" Target="21.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="1.000000" Target="22.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="333.000000" Y="26.250000" NetDist="false" CounterVal="0" Pivot="veh___619___"/>
+				<SpeedChange Rate="0.000000" Target="22.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___629___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="3.000000" Target="16.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="3.000000" Target="19.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="3.000000" Target="22.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="3.000000" Target="25.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="2.000000" Target="23.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="314.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___629___"/>
+				<SpeedChange Rate="0.000000" Target="23.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___639___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="3.000000" Target="12.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="3.000000" Target="15.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="2.000000" Target="13.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="1.000000" Target="14.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="3.000000" Target="17.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="343.000000" Y="31.500000" NetDist="false" CounterVal="0" Pivot="veh___639___"/>
+				<SpeedChange Rate="0.000000" Target="17.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		<PlayerActions Player="veh___649___">
+			<Action Name="speed_change0">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="3.000000" Target="9.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="0.000000"/>
+			</Action>
+			<Action Name="speed_change1">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="1.000000" Target="10.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="1.000000"/>
+			</Action>
+			<Action Name="speed_change2">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="0.000000" Target="10.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="2.000000"/>
+			</Action>
+			<Action Name="speed_change3">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="3.000000" Target="7.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="3.000000"/>
+			</Action>
+			<Action Name="speed_change4">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="3.000000" Target="4.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="4.000000"/>
+			</Action>
+			<Action Name="speed_change5">
+				<PosAbsolute CounterID="" CounterComp="COMP_EQ" Radius="5.0000000000000000e+00" X="373.000000" Y="22.750000" NetDist="false" CounterVal="0" Pivot="veh___649___"/>
+				<SpeedChange Rate="0.000000" Target="4.000000" Force="true" ExecutionTimes="1" ActiveOnEnter="true" DelayTime="5.000000"/>
+			</Action>
+		</PlayerActions>
+		</TrafficControl>
+	<MovingObjectsControl>
+		<PathShape ShapeId="0" ShapeType="polyline" Closed="false" Name="PathShape0">
+			<Waypoint X="276.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="300.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="327.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="357.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="390.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="426.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="426.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="1" ShapeType="polyline" Closed="false" Name="PathShape1">
+			<Waypoint X="276.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="300.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="327.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="357.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="390.000000" Y="28.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="426.000000" Y="28.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="426.000000" Y="28.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="2" ShapeType="polyline" Closed="false" Name="PathShape2">
+			<Waypoint X="333.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="349.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="364.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="382.000000" Y="26.250000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="403.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="425.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="425.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="3" ShapeType="polyline" Closed="false" Name="PathShape3">
+			<Waypoint X="314.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="330.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="349.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="371.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="396.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="419.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="419.000000" Y="24.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="4" ShapeType="polyline" Closed="false" Name="PathShape4">
+			<Waypoint X="343.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="355.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="370.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="383.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="397.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="414.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="414.000000" Y="31.500000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		<PathShape ShapeId="5" ShapeType="polyline" Closed="false" Name="PathShape5">
+			<Waypoint X="373.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="382.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="392.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="402.000000" Y="22.750000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="409.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="413.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			<Waypoint X="413.000000" Y="21.000000" Options="0x00000000" Z="0.0" Weight="1.0" Yaw="0.0" Pitch="0.0" Roll="0.0"/>
+			</PathShape>
+		</MovingObjectsControl>
+	<LightSigns/>
+	<Selections/>
+</Scenario>

@@ -1,0 +1,609 @@
+
+# AUTO GENERATED OSC: cex_smooth_birdseye - Source: M²oRTy
+
+# Prerequisites
+# Import map and helper nodes/subscenarios
+import "../../../vehicle/system_cuts.osc"
+import "../../scenario_blocks/cufu/aca_hands_on.osc"
+import "../../scenario_blocks/map_agnostic/scenario_blocks.osc"
+
+# Main Scenario
+scenario cex_smooth_birdseye:
+  # Map
+  scenario_map: map = map(map_file: "StraightThreeLaneHighwayRQ36.osm")
+
+  # Vehicles
+  ego: ego_vehicle_pace  # replace with specific vehicle type if necessary
+  
+  veh___609___: vehicle
+  veh___619___: vehicle
+  veh___629___: vehicle
+  veh___639___: vehicle
+  veh___649___: vehicle
+
+
+  # Trajectories
+  
+  ego_trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 211.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 0.0000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+  veh___609____trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 211.00, y: 1.7500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 14.000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+  veh___619____trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 269.00, y: 5.2500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 15.000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+  veh___629____trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 300.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 10.000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+  veh___639____trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 351.00, y: 10.500, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 9.0000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+  veh___649____trajectory : trajectory = trajectory(\
+  time_stamps : [0.0000, 0.0243, 0.0487, 0.0731, 0.0975, 0.1219, 0.1463, 0.1707, 0.1951, 0.2195, 0.2439, 0.2682, 0.2926, 0.3170, 0.3414, 0.3658, 0.3902, 0.4146, 0.4390, 0.4634, 0.4878, 0.5121, 0.5365, 0.5609, 0.5853, 0.6097, 0.6341, 0.6585, 0.6829, 0.7073, 0.7317, 0.7560, 0.7804, 0.8048, 0.8292, 0.8536, 0.8780, 0.9024, 0.9268, 0.9512, 0.9756, 1.0000],\
+  points: [\
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0000
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0243
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0487
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0731
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.0975
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1219
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1463
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1707
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.1951
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2195
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2439
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2682
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.2926
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3170
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3414
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3658
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.3902
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4146
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4390
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4634
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.4878
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5121
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5365
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5609
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.5853
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6097
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6341
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6585
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.6829
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7073
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7317
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7560
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.7804
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8048
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8292
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8536
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.8780
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9024
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9268
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9512
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0)),\  # T: 0.9756
+  pose_3d(position: position_3d(x: 402.00, y: 0.0000, z: 0.0000), orientation: orientation_3d(yaw: 0.0000, pitch: 0.0, roll: 0.0))],\ # T: 1.0000
+  nsdm_translational_velocities: [\
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.0000
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.0243
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.0487
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.0731
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.0975
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.1219
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.1463
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.1707
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.1951
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.2195
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.2439
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.2682
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.2926
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.3170
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.3414
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.3658
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.3902
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.4146
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.4390
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.4634
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.4878
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.5121
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.5365
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.5609
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.5853
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.6097
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.6341
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.6585
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.6829
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.7073
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.7317
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.7560
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.7804
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.8048
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.8292
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.8536
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.8780
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.9024
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.9268
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.9512
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000),\ # T: 0.9756
+  translational_velocity_3d(x: 5.0000, y: 0.0000, z: 0.0000)]) # T: 1.0000
+
+
+
+  keep(nsdm_simulation_time() < 5)
+  do serial():
+    # INIT NODES
+    parallel():
+      
+      ego.assign_position(position_3d(x: 211.000000, y: 0.000000, z: 0.000000))
+      ego.assign_speed(0.000000)
+
+      veh___609___.assign_position(position_3d(x: 211.000000, y: 1.750000, z: 0.000000))
+      veh___609___.assign_speed(14.000000)
+
+      veh___619___.assign_position(position_3d(x: 269.000000, y: 5.250000, z: 0.000000))
+      veh___619___.assign_speed(15.000000)
+
+      veh___629___.assign_position(position_3d(x: 300.000000, y: 0.000000, z: 0.000000))
+      veh___629___.assign_speed(10.000000)
+
+      veh___639___.assign_position(position_3d(x: 351.000000, y: 10.500000, z: 0.000000))
+      veh___639___.assign_speed(9.000000)
+
+      veh___649___.assign_position(position_3d(x: 402.000000, y: 0.000000, z: 0.000000))
+      veh___649___.assign_speed(5.000000)
+
+
+    # MANEUVER NODES
+    parallel():
+      run_customer_function_with_vmm_mock(ego)
+      
+      ego.replay_trajectory(absolute: ego_trajectory)
+      veh___609___.replay_trajectory(absolute: veh___609____trajectory)
+      veh___619___.replay_trajectory(absolute: veh___619____trajectory)
+      veh___629___.replay_trajectory(absolute: veh___629____trajectory)
+      veh___639___.replay_trajectory(absolute: veh___639____trajectory)
+      veh___649___.replay_trajectory(absolute: veh___649____trajectory)
+
+
+      serial():
+        parallel(): # Engage hands on mode
+          keep_speed_and_lane_until_stack_engaged(ego)
+          activate_hands_on(ego)
+
+        parallel():
+          # Ego Maneuvers (rough attempt at reproducing the modelchecker output for ego)
+          
+
+          ego.drive() with:
+            keep(ego.is_fully_controlled_by_sut())

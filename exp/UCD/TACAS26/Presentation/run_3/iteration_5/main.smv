@@ -1,0 +1,45 @@
+#include "planner.cpp_combined.k2.smv"
+#include "EnvModel.smv"
+
+MODULE Globals
+VAR
+"loc" : boolean;
+
+MODULE main
+VAR
+  globals : Globals; 
+  env : EnvModel;
+  planner : "checkLCConditionsFastLane"(globals."loc");
+
+INVARSPEC !(env.veh___609___.abs_pos - env.veh___649___.abs_pos < 50 & env.veh___609___.abs_pos > env.veh___619___.abs_pos& env.veh___619___.abs_pos > env.veh___629___.abs_pos& env.veh___629___.abs_pos > env.veh___639___.abs_pos& env.veh___639___.abs_pos > env.veh___649___.abs_pos);
+INIT env.veh___609___.abs_pos = 214;
+INIT env.veh___609___.v = 17;
+INIT env.veh___609___.lane_b0;
+INIT env.veh___609___.lane_b1;
+INIT !env.veh___609___.lane_b2;
+INIT !env.veh___609___.lane_b3;
+INIT env.veh___619___.abs_pos = 279;
+INIT env.veh___619___.v = 27;
+INIT !env.veh___619___.lane_b0;
+INIT !env.veh___619___.lane_b1;
+INIT !env.veh___619___.lane_b2;
+INIT env.veh___619___.lane_b3;
+INIT env.veh___629___.abs_pos = 308;
+INIT env.veh___629___.v = 21;
+INIT env.veh___629___.lane_b0;
+INIT !env.veh___629___.lane_b1;
+INIT !env.veh___629___.lane_b2;
+INIT !env.veh___629___.lane_b3;
+INIT env.veh___639___.abs_pos = 335;
+INIT env.veh___639___.v = 1;
+INIT !env.veh___639___.lane_b0;
+INIT env.veh___639___.lane_b1;
+INIT !env.veh___639___.lane_b2;
+INIT !env.veh___639___.lane_b3;
+INIT env.veh___649___.abs_pos = 378;
+INIT env.veh___649___.v = 4;
+INIT !env.veh___649___.lane_b0;
+INIT env.veh___649___.lane_b1;
+INIT !env.veh___649___.lane_b2;
+INIT !env.veh___649___.lane_b3;
+INIT env.ego.abs_pos = 214;
