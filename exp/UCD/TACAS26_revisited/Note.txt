@@ -1,0 +1,1 @@
+The "task"s without a suffix are the ones evaluated in the paper (where there is more than one folder for a task). The "other" results of task 5 are partially discussed in the paper, but do not count into the "main set of experiments".

@@ -1,0 +1,30 @@
+diff --git a/morty/envmodel_config.tpl.json b/morty/envmodel_config.tpl.json
+index cb6522e..756962f 100644
+--- a/morty/envmodel_config.tpl.json
++++ b/morty/envmodel_config.tpl.json
+@@ -84,7 +84,7 @@
+       "SCENGEN_MODE": false,
+       "SCENGEN_UNIVERSAL_PROPERTIES": "0-0",
+       "SECTIONS": "#{sections}#",
+-      "MAXSPEEDNONEGO": 100,
++      "MAXSPEEDNONEGO": 50,
+       "MINSTARTSPEEDNONEGO_UCD": 20,
+       "MAXSTARTSPEEDNONEGO_UCD": 40,
+       "UCD_CONFIG_PRIOS": "_config_vehlen=9_vehwidth=9;_config_vehlen=8_vehwidth=9;_config_vehlen=7_vehwidth=9;_config_vehlen=6_vehwidth=9;_config_vehlen=9_vehwidth=8;_config_vehlen=8_vehwidth=8;_config_vehlen=7_vehwidth=8;_config_vehlen=6_vehwidth=8;_config_vehlen=9_vehwidth=7;_config_vehlen=8_vehwidth=7;_config_vehlen=7_vehwidth=7;_config_vehlen=6_vehwidth=7;_config_vehlen=9_vehwidth=6;_config_vehlen=8_vehwidth=6;_config_vehlen=7_vehwidth=6;_config_vehlen=6_vehwidth=6;",
+diff --git a/morty/morty.py b/morty/morty.py
+index e3ac7be..38138ab 100644
+--- a/morty/morty.py
++++ b/morty/morty.py
+@@ -577,10 +577,10 @@ for run_id, seedo in scheduler:
+         
+         # shift cars a little with gauss distribution (scale is deviation in meters for 2/3).
+         vehicle.position[0] += rng.normal(loc=0.0, scale=10)
+-        vehicle.position[1] += rng.normal(loc=0.0, scale=1)
++        vehicle.position[1] += rng.normal(loc=0.0, scale=10000)
+         
+         # Clamp lateral position to valid road boundaries
+-        vehicle.position[1] = max(min(vehicle.position[1], y_max_tech), y_min_tech)
++        vehicle.position[1] = max(min(vehicle.position[1], y_max_tech - 0.75), y_min_tech + 0.75)
+         
+         print(f"Seeding vehicle {cnt} at position {vehicle.position} with speed {vehicle.speed} and heading {vehicle.heading}.")
+ 

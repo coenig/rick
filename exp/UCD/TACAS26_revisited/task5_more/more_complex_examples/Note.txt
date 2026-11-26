@@ -1,0 +1,3 @@
+Two avoidable types of crashes or blind events have not been excluded in all runs:
+1. "Invalid": Already the initial random placement is not drivable.
+2. "Out of road boundaries": In the very end, usually when the task is essentially already solved, car 1 drives towards a <0 position, leading to blind events.

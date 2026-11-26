@@ -1,0 +1,109 @@
+*** This is nuXmv 2.1.0 (compiled on Fri Aug 29 10:21:44 2025)
+*** Copyright (c) 2014-2025, Fondazione Bruno Kessler
+*** For more information on nuXmv see https://nuxmv.fbk.eu
+*** or email to <nuxmv@fbk.eu>.
+*** Please report bugs at Please report bugs to <nusmv-users@fbk.eu>
+*** (click on "Login Anonymously" to access)
+*** Alternatively write to <nuxmv@fbk.eu>.
+
+*** This version of nuXmv is linked to NuSMV 2.7.0.
+*** For more information on NuSMV see <http://nusmv.fbk.eu>
+*** or email to <nusmv-users@fbk.eu>.
+*** Copyright (C) 2010-2025, Fondazione Bruno Kessler
+
+*** This version of nuXmv is linked to the CUDD library version 2.4.1
+*** Copyright (c) 1995-2004, Regents of the University of Colorado
+
+*** This version of nuXmv is linked to the MiniSat SAT solver. 
+*** See http://minisat.se/MiniSat.html
+*** Copyright (c) 2003-2006, Niklas Een, Niklas Sorensson
+*** Copyright (c) 2007-2010, Niklas Sorensson
+
+*** This version of nuXmv is linked to MathSAT
+*** Copyright (C) 2009-2019 by Fondazione Bruno Kessler
+*** Copyright (C) 2009-2019 by University of Trento and others
+*** See http://mathsat.fbk.eu
+
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 0
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 1
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 2
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 3
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 4
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 5
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 6
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 7
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 8
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 9
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 10
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 11
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 12
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 13
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 14
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 15
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 16
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 17
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 18
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 19
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 20
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 21
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 22
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 23
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 24
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 25
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 26
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 27
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 28
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 29
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 30
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 31
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 32
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 33
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 34
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 35
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 36
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 37
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 38
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 39
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 40
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 41
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 42
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 43
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 44
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 45
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 46
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 47
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 48
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 49
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 50
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 51
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 52
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 53
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 54
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 55
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 56
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 57
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 58
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 59
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 60
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 61
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 62
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 63
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 64
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 65
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 66
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 67
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 68
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 69
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 70
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 71
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 72
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 73
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 74
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 75
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 76
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 77
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 78
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 79
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 80
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 81
+-- no counterexample found for invariant !(env.veh___609___.abs_pos >= env.veh___669___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos) up to 82

@@ -1,0 +1,2152 @@
+#include "planner.cpp_combined.k2.smv"
+#include "EnvModel.smv"
+
+
+MODULE Globals
+VAR
+"loc" : boolean;
+
+MODULE main
+VAR
+  globals : Globals; 
+  env : EnvModel;
+  planner : "checkLCConditionsFastLane"(globals."loc");
+
+
+ env.veh___6TEMPORARRAY19___.v : integer;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--SPEC-STUFF
+
+-- Do not change the wording of the above line and its corresponding closing line! It is used to detect the SPEC part
+-- to be able to replace just it when running the MC without re-generating the EnvModel. It is also used for UCD.
+
+-- Working in folder './examples/exp_config_vehlen=9_vehwidth=9'.
+-- This run is based on GIT commit: 086766226e8b9b1ff801cb13bb1d65a72431bc84
+
+-- Storing patch in './examples/exp_config_vehlen=9_vehwidth=9/git_patch.txt' in case the current state is dirty.
+
+
+
+--ADDONS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-- UCD addons --
+-- UCD experiment7 --
+
+-- INVAR env.veh___609___.v >= 20;
+-- INVAR env.veh___619___.v <= -20;
+TRANS (((env.veh___619___.abs_pos - env.veh___609___.abs_pos) < 0)
+       != ((next(env.veh___619___.abs_pos) - next(env.veh___609___.abs_pos)) < 0))
+       -> ((env.veh___609___.on_normalized_lane = next(env.veh___609___.on_normalized_lane)) & 
+          (env.veh___619___.on_normalized_lane = next(env.veh___619___.on_normalized_lane)));
+INVAR env.veh___629___.v = 0;
+INVAR env.veh___639___.v = 0;
+INVAR env.veh___649___.v = 0;
+INVAR env.veh___659___.v = 0;
+INVAR env.veh___669___.v = 0;
+INVAR env.veh___679___.v = 0;
+INVAR env.veh___689___.v = 0;
+INVAR env.veh___699___.v = 0;
+INVAR env.veh___6109___.v = 0;
+INVAR env.veh___6119___.v = 0;
+-- EO UCD addons --
+
+--EO-ADDONS
+
+
+
+INVARSPEC !(env.veh___609___.abs_pos >= env.veh___6119___.abs_pos & env.veh___619___.abs_pos <= env.veh___629___.abs_pos);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-- INIT CONSTRAINTS
+INIT env.veh___609___.abs_pos = 1045;
+INIT env.veh___609___.v = 42;
+INIT env.veh___609___.on_straight_section = 0;
+INIT env.veh___609___.traversion_from = -1;
+INIT env.veh___609___.traversion_to = -1;
+INIT !env.veh___609___.lane_b0;
+INIT !env.veh___609___.lane_b1;
+INIT !env.veh___609___.lane_b2;
+INIT !env.veh___609___.lane_b3;
+INIT !env.veh___609___.lane_b4;
+INIT !env.veh___609___.lane_b5;
+INIT env.veh___609___.lane_b6;
+INIT env.veh___609___.lane_b7;
+INIT !env.veh___609___.lane_b8;
+INIT !env.veh___609___.lane_b9;
+INIT !env.veh___609___.lane_b10;
+INIT !env.veh___609___.lane_b11;
+INIT !env.veh___609___.lane_b12;
+INIT env.veh___619___.abs_pos = 2;
+INIT env.veh___619___.v = -48;
+INIT env.veh___619___.on_straight_section = 0;
+INIT env.veh___619___.traversion_from = -1;
+INIT env.veh___619___.traversion_to = -1;
+INIT !env.veh___619___.lane_b0;
+INIT !env.veh___619___.lane_b1;
+INIT !env.veh___619___.lane_b2;
+INIT !env.veh___619___.lane_b3;
+INIT !env.veh___619___.lane_b4;
+INIT env.veh___619___.lane_b5;
+INIT !env.veh___619___.lane_b6;
+INIT !env.veh___619___.lane_b7;
+INIT !env.veh___619___.lane_b8;
+INIT !env.veh___619___.lane_b9;
+INIT !env.veh___619___.lane_b10;
+INIT !env.veh___619___.lane_b11;
+INIT !env.veh___619___.lane_b12;
+INIT env.veh___629___.abs_pos = 43;
+INIT env.veh___629___.v = 0;
+INIT env.veh___629___.on_straight_section = 0;
+INIT env.veh___629___.traversion_from = -1;
+INIT env.veh___629___.traversion_to = -1;
+INIT !env.veh___629___.lane_b0;
+INIT env.veh___629___.lane_b1;
+INIT !env.veh___629___.lane_b2;
+INIT !env.veh___629___.lane_b3;
+INIT !env.veh___629___.lane_b4;
+INIT !env.veh___629___.lane_b5;
+INIT !env.veh___629___.lane_b6;
+INIT !env.veh___629___.lane_b7;
+INIT !env.veh___629___.lane_b8;
+INIT !env.veh___629___.lane_b9;
+INIT !env.veh___629___.lane_b10;
+INIT !env.veh___629___.lane_b11;
+INIT !env.veh___629___.lane_b12;
+INIT env.veh___639___.abs_pos = 209;
+INIT env.veh___639___.v = 0;
+INIT env.veh___639___.on_straight_section = 0;
+INIT env.veh___639___.traversion_from = -1;
+INIT env.veh___639___.traversion_to = -1;
+INIT !env.veh___639___.lane_b0;
+INIT env.veh___639___.lane_b1;
+INIT !env.veh___639___.lane_b2;
+INIT !env.veh___639___.lane_b3;
+INIT !env.veh___639___.lane_b4;
+INIT !env.veh___639___.lane_b5;
+INIT !env.veh___639___.lane_b6;
+INIT !env.veh___639___.lane_b7;
+INIT !env.veh___639___.lane_b8;
+INIT !env.veh___639___.lane_b9;
+INIT !env.veh___639___.lane_b10;
+INIT !env.veh___639___.lane_b11;
+INIT !env.veh___639___.lane_b12;
+INIT env.veh___649___.abs_pos = 393;
+INIT env.veh___649___.v = 0;
+INIT env.veh___649___.on_straight_section = 0;
+INIT env.veh___649___.traversion_from = -1;
+INIT env.veh___649___.traversion_to = -1;
+INIT !env.veh___649___.lane_b0;
+INIT env.veh___649___.lane_b1;
+INIT !env.veh___649___.lane_b2;
+INIT !env.veh___649___.lane_b3;
+INIT !env.veh___649___.lane_b4;
+INIT !env.veh___649___.lane_b5;
+INIT !env.veh___649___.lane_b6;
+INIT !env.veh___649___.lane_b7;
+INIT !env.veh___649___.lane_b8;
+INIT !env.veh___649___.lane_b9;
+INIT !env.veh___649___.lane_b10;
+INIT !env.veh___649___.lane_b11;
+INIT !env.veh___649___.lane_b12;
+INIT env.veh___659___.abs_pos = 383;
+INIT env.veh___659___.v = 0;
+INIT env.veh___659___.on_straight_section = 0;
+INIT env.veh___659___.traversion_from = -1;
+INIT env.veh___659___.traversion_to = -1;
+INIT !env.veh___659___.lane_b0;
+INIT !env.veh___659___.lane_b1;
+INIT !env.veh___659___.lane_b2;
+INIT !env.veh___659___.lane_b3;
+INIT !env.veh___659___.lane_b4;
+INIT !env.veh___659___.lane_b5;
+INIT !env.veh___659___.lane_b6;
+INIT !env.veh___659___.lane_b7;
+INIT !env.veh___659___.lane_b8;
+INIT !env.veh___659___.lane_b9;
+INIT !env.veh___659___.lane_b10;
+INIT env.veh___659___.lane_b11;
+INIT !env.veh___659___.lane_b12;
+INIT env.veh___669___.abs_pos = 574;
+INIT env.veh___669___.v = 0;
+INIT env.veh___669___.on_straight_section = 0;
+INIT env.veh___669___.traversion_from = -1;
+INIT env.veh___669___.traversion_to = -1;
+INIT !env.veh___669___.lane_b0;
+INIT !env.veh___669___.lane_b1;
+INIT !env.veh___669___.lane_b2;
+INIT !env.veh___669___.lane_b3;
+INIT !env.veh___669___.lane_b4;
+INIT !env.veh___669___.lane_b5;
+INIT !env.veh___669___.lane_b6;
+INIT !env.veh___669___.lane_b7;
+INIT !env.veh___669___.lane_b8;
+INIT !env.veh___669___.lane_b9;
+INIT !env.veh___669___.lane_b10;
+INIT env.veh___669___.lane_b11;
+INIT !env.veh___669___.lane_b12;
+INIT env.veh___679___.abs_pos = 650;
+INIT env.veh___679___.v = 0;
+INIT env.veh___679___.on_straight_section = 0;
+INIT env.veh___679___.traversion_from = -1;
+INIT env.veh___679___.traversion_to = -1;
+INIT !env.veh___679___.lane_b0;
+INIT env.veh___679___.lane_b1;
+INIT !env.veh___679___.lane_b2;
+INIT !env.veh___679___.lane_b3;
+INIT !env.veh___679___.lane_b4;
+INIT !env.veh___679___.lane_b5;
+INIT !env.veh___679___.lane_b6;
+INIT !env.veh___679___.lane_b7;
+INIT !env.veh___679___.lane_b8;
+INIT !env.veh___679___.lane_b9;
+INIT !env.veh___679___.lane_b10;
+INIT !env.veh___679___.lane_b11;
+INIT !env.veh___679___.lane_b12;
+INIT env.veh___689___.abs_pos = 700;
+INIT env.veh___689___.v = 0;
+INIT env.veh___689___.on_straight_section = 0;
+INIT env.veh___689___.traversion_from = -1;
+INIT env.veh___689___.traversion_to = -1;
+INIT !env.veh___689___.lane_b0;
+INIT env.veh___689___.lane_b1;
+INIT !env.veh___689___.lane_b2;
+INIT !env.veh___689___.lane_b3;
+INIT !env.veh___689___.lane_b4;
+INIT !env.veh___689___.lane_b5;
+INIT !env.veh___689___.lane_b6;
+INIT !env.veh___689___.lane_b7;
+INIT !env.veh___689___.lane_b8;
+INIT !env.veh___689___.lane_b9;
+INIT !env.veh___689___.lane_b10;
+INIT !env.veh___689___.lane_b11;
+INIT !env.veh___689___.lane_b12;
+INIT env.veh___699___.abs_pos = 875;
+INIT env.veh___699___.v = 0;
+INIT env.veh___699___.on_straight_section = 0;
+INIT env.veh___699___.traversion_from = -1;
+INIT env.veh___699___.traversion_to = -1;
+INIT !env.veh___699___.lane_b0;
+INIT !env.veh___699___.lane_b1;
+INIT !env.veh___699___.lane_b2;
+INIT !env.veh___699___.lane_b3;
+INIT !env.veh___699___.lane_b4;
+INIT !env.veh___699___.lane_b5;
+INIT !env.veh___699___.lane_b6;
+INIT !env.veh___699___.lane_b7;
+INIT !env.veh___699___.lane_b8;
+INIT !env.veh___699___.lane_b9;
+INIT !env.veh___699___.lane_b10;
+INIT env.veh___699___.lane_b11;
+INIT !env.veh___699___.lane_b12;
+INIT env.veh___6109___.abs_pos = 940;
+INIT env.veh___6109___.v = 0;
+INIT env.veh___6109___.on_straight_section = 0;
+INIT env.veh___6109___.traversion_from = -1;
+INIT env.veh___6109___.traversion_to = -1;
+INIT !env.veh___6109___.lane_b0;
+INIT env.veh___6109___.lane_b1;
+INIT !env.veh___6109___.lane_b2;
+INIT !env.veh___6109___.lane_b3;
+INIT !env.veh___6109___.lane_b4;
+INIT !env.veh___6109___.lane_b5;
+INIT !env.veh___6109___.lane_b6;
+INIT !env.veh___6109___.lane_b7;
+INIT !env.veh___6109___.lane_b8;
+INIT !env.veh___6109___.lane_b9;
+INIT !env.veh___6109___.lane_b10;
+INIT !env.veh___6109___.lane_b11;
+INIT !env.veh___6109___.lane_b12;
+INIT env.veh___6119___.abs_pos = 1014;
+INIT env.veh___6119___.v = 0;
+INIT env.veh___6119___.on_straight_section = 0;
+INIT env.veh___6119___.traversion_from = -1;
+INIT env.veh___6119___.traversion_to = -1;
+INIT !env.veh___6119___.lane_b0;
+INIT !env.veh___6119___.lane_b1;
+INIT !env.veh___6119___.lane_b2;
+INIT !env.veh___6119___.lane_b3;
+INIT !env.veh___6119___.lane_b4;
+INIT !env.veh___6119___.lane_b5;
+INIT !env.veh___6119___.lane_b6;
+INIT !env.veh___6119___.lane_b7;
+INIT !env.veh___6119___.lane_b8;
+INIT !env.veh___6119___.lane_b9;
+INIT !env.veh___6119___.lane_b10;
+INIT env.veh___6119___.lane_b11;
+INIT !env.veh___6119___.lane_b12;
+INIT env.ego.abs_pos = 1045;
+
+-- EO INIT CONSTRAINTS
+--EO-SPEC-STUFF

@@ -1,0 +1,13 @@
+diff --git a/morty/envmodel_config.tpl.json b/morty/envmodel_config.tpl.json
+index 2982d99..ddda2ea 100644
+--- a/morty/envmodel_config.tpl.json
++++ b/morty/envmodel_config.tpl.json
+@@ -71,7 +71,7 @@
+       "NONEGOS": 5,
+       "NUMLANES": 2,
+       "LATERAL_LC_GRANULARITY": 10,
+-      "MAX_JUMP_OVER_TECHNICAL_LANES": 5,
++      "MAX_JUMP_OVER_TECHNICAL_LANES": 2,
+       "SIMPLE_LC": true,
+       "LANE_WIDTH": 400,
+       "VEHICLE_WIDTH": "#{ vehwidth * 40 - 20 }#",

@@ -1,0 +1,13 @@
+diff --git a/morty/envmodel_config.tpl.json b/morty/envmodel_config.tpl.json
+index cb6522e..756962f 100644
+--- a/morty/envmodel_config.tpl.json
++++ b/morty/envmodel_config.tpl.json
+@@ -84,7 +84,7 @@
+       "SCENGEN_MODE": false,
+       "SCENGEN_UNIVERSAL_PROPERTIES": "0-0",
+       "SECTIONS": "#{sections}#",
+-      "MAXSPEEDNONEGO": 100,
++      "MAXSPEEDNONEGO": 50,
+       "MINSTARTSPEEDNONEGO_UCD": 20,
+       "MAXSTARTSPEEDNONEGO_UCD": 40,
+       "UCD_CONFIG_PRIOS": "_config_vehlen=9_vehwidth=9;_config_vehlen=8_vehwidth=9;_config_vehlen=7_vehwidth=9;_config_vehlen=6_vehwidth=9;_config_vehlen=9_vehwidth=8;_config_vehlen=8_vehwidth=8;_config_vehlen=7_vehwidth=8;_config_vehlen=6_vehwidth=8;_config_vehlen=9_vehwidth=7;_config_vehlen=8_vehwidth=7;_config_vehlen=7_vehwidth=7;_config_vehlen=6_vehwidth=7;_config_vehlen=9_vehwidth=6;_config_vehlen=8_vehwidth=6;_config_vehlen=7_vehwidth=6;_config_vehlen=6_vehwidth=6;",
